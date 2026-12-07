@@ -1,0 +1,24 @@
+[project]
+name = "pystlx-docs"
+version = "0.1.0"
+description = "Documentation for PySTLx"
+readme = "README.md"
+authors = [
+    { name = "Prasad Raju G", email = "gls.prasadraju@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "sphinx-breeze-theme",
+]
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "sphinx-autobuild>=2025.8.25",
+]

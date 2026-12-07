@@ -1,0 +1,13 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Sphinx generated output
+docs/build/
+docs/source/.doctrees/
+_build/
+_site/
+
+# macOS
+.DS_Store

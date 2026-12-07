@@ -1,0 +1,7 @@
+html[data-theme="dark"] {
+  --bz-color-surface: oklch(0.25 0 0);
+  --bz-color-text: oklch(0.92 0 0);
+  --bz-color-muted: oklch(0.75 0 0);
+  --bz-color-outline: oklch(0.6 0 0 / 0.2);
+  --bz-color-shadow: oklch(0.1 0 0 / 0.3);
+}
