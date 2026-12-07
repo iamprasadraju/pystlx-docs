@@ -7,3 +7,4 @@ Container types provided by PySTLx.
    :maxdepth: 2
 
    sequence/index
+   tree/index
