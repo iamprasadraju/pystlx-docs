@@ -8,6 +8,13 @@ General Tree
 **General Tree:** a basic tree with no rules any node (parent, root, childs)
 can have any number of children - in my perspective a fancy linked list.
 
+.. raw:: html
+
+   <div align="center">
+     <img src="https://media.geeksforgeeks.org/wp-content/uploads/20191005131555/General-Tree.jpg"  width="200px" height="200px" alt="General Tree">
+   </div>
+
+
 I can think of a few ways to implement this:
 
 1. **Fixed number of children:** We need to know how many child nodes a node will have before building the tree. This number must be assigned to the `Node`.
@@ -29,5 +36,12 @@ I can think of a few ways to implement this:
 
 Interface
 ^^^^^^^^^
+.. code:: python
+   :number-lines:
 
-@property : root -> return data in root node
+   from pystlx.containers.tree import GeneralTree
+
+   t = GeneralTree("a")
+
+- root : return data in root node @property > t.root -> 'a'
+- attach(parent, child) : attach a node specified node (here parent) : method > t.attach(t._root, new_node)
